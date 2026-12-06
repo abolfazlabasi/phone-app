@@ -1,0 +1,6 @@
+{
+  "name": "رمزگشا",
+  "description": "بازی فکری آفلاین کشف رمز چهاررقمی با ۱۰۰ مرحله، چالش روزانه، سیستم سکه و راهنما",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

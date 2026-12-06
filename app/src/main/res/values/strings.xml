@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">رمزگشا</string>
+    <string name="app_subtitle_en">CODE BREAKER</string>
+    <string name="app_tagline">معمای کشف رمزهای چهاررقمی • ۱۰۰٪ آفلاین</string>
+
+    <!-- Navigation & General -->
+    <string name="nav_back">بازگشت</string>
+    <string name="action_continue">ادامه بازی</string>
+    <string name="action_start_game">شروع بازی</string>
+    <string name="action_level_select">انتخاب مراحل</string>
+    <string name="action_daily_challenge">چالش روزانه</string>
+    <string name="action_shop">فروشگاه و راهنما</string>
+    <string name="action_stats">آمار عملکرد</string>
+    <string name="action_settings">تنظیمات</string>
+    <string name="action_tutorial">آموزش بازی</string>
+    <string name="action_retry">تلاش مجدد</string>
+    <string name="action_next_level">مرحله بعدی</string>
+    <string name="action_replay_level">تکرار مرحله</string>
+    <string name="action_back_to_levels">بازگشت به مراحل</string>
+    <string name="action_confirm">تایید</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_close">بستن</string>
+
+    <!-- Difficulty Tiers -->
+    <string name="tier_all">همه</string>
+    <string name="tier_easy">آسان</string>
+    <string name="tier_medium">متوسط</string>
+    <string name="tier_hard">سخت</string>
+    <string name="tier_pro">حرفه‌ای</string>
+
+    <!-- Game Screen -->
+    <string name="game_level_title">مرحله %s</string>
+    <string name="game_daily_title">چالش روزانه</string>
+    <string name="game_attempts_left">فرصت باقی‌مانده: %1$s از %2$s</string>
+    <string name="game_exact_match">درست و به‌جا</string>
+    <string name="game_misplaced_match">درست و نابه‌جا</string>
+    <string name="game_submit_guess">ثبت حدس</string>
+    <string name="game_clear_digit">پاک کردن</string>
+    <string name="game_duplicate_digit_hint">هر ۴ رقم رمز باید متفاوت باشند</string>
+    <string name="game_empty_history">اولین حدس چهاررقمی خود را وارد کنید</string>
+    <string name="game_scratch_tip">نگه داشتن روی هر عدد = علامت‌گذاری خط‌خورده</string>
+
+    <!-- Hints -->
+    <string name="hint_reveal_digit">کشف یک رقم</string>
+    <string name="hint_eliminate_two">حذف ۲ عدد غلط</string>
+    <string name="hint_extra_attempt">۱ فرصت اضافه</string>
+    <string name="hint_not_enough_coins">سکه کافی ندارید! به فروشگاه سر بزنید.</string>
+
+    <!-- Victory & Defeat -->
+    <string name="victory_title">رمز شکسته شد!</string>
+    <string name="victory_subtitle">عملکرد درخشان در کشف رمز مخفی</string>
+    <string name="victory_new_record">رکورد جدید ثبت شد!</string>
+    <string name="defeat_title">فرصت‌ها به پایان رسید!</string>
+    <string name="defeat_timeout_title">زمان به پایان رسید!</string>
+    <string name="defeat_subtitle">نگران نباشید، با یک رمز تازه دوباره تلاش کنید</string>
+    <string name="secret_code_reveal">رمز مخفی: %s</string>
+
+    <!-- Shop & Monetization -->
+    <string name="shop_title">فروشگاه سکه و راهنما</string>
+    <string name="shop_daily_gift_title">جایزه روزانه رایگان</string>
+    <string name="shop_daily_gift_claim">دریافت ۳۰ سکه</string>
+    <string name="shop_daily_gift_claimed">جایزه امروز دریافت شده</string>
+    <string name="shop_bazaar_section">بسته‌های سکه (آماده اتصال کافه‌بازار)</string>
+    <string name="shop_ad_section">سکه رایگان با تبلیغ ویدیویی</string>
+    <string name="shop_sdk_not_configured_title">آماده اتصال به درگاه</string>
+    <string name="shop_sdk_not_configured_desc">این بخش به رابط استاندارد پرداخت کافه‌بازار و سرویس تبلیغات متصل است. پس از افزودن کلید و SDK معتبر در نسخه انتشار، به‌صورت خودکار فعال می‌شود.</string>
+
+    <!-- Stats -->
+    <string name="stats_title">آمار و رکوردهای بازیکن</string>
+    <string name="stats_wins">تعداد برد</string>
+    <string name="stats_losses">تعداد باخت</string>
+    <string name="stats_win_rate">نرخ پیروزی</string>
+    <string name="stats_best_score">بهترین امتیاز</string>
+    <string name="stats_best_streak">بهترین برد متوالی</string>
+    <string name="stats_total_stars">مجموع ستاره‌ها</string>
+
+    <!-- Settings -->
+    <string name="settings_title">تنظیمات بازی</string>
+    <string name="settings_sound">افکت‌های صوتی</string>
+    <string name="settings_vibration">لرزش (ویبره)</string>
+    <string name="settings_persian_digits">نمایش ارقام فارسی (۱۲۳)</string>
+    <string name="settings_replay_tutorial">مشاهده آموزش تعاملی</string>
+    <string name="settings_reset_progress">شروع مجدد بازی (پاکسازی پیشرفت)</string>
+    <string name="settings_reset_confirm_title">شروع مجدد بازی؟</string>
+    <string name="settings_reset_confirm_body">تمام مراحل، ستاره‌ها، سکه‌ها و آمار ذخیره شده به حالت اولیه برمی‌گردد. این عمل قابل بازگشت نیست.</string>
+    <string name="settings_offline_badge">حالت کاملاً آفلاین و بدون نیاز به اینترنت فعال است</string>
+</resources>
